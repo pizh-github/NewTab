@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>新标签页</title>
+  <link rel="stylesheet" href="newtab.css">
+</head>
+<body>
+  <div id="background-overlay"></div>
+  <main class="layout">
+    <header class="top-bar glass">
+      <div class="logo">
+        <div class="logo-mark">∞</div>
+        <div class="logo-text">
+          <span class="title">Infinity 风格</span>
+          <span class="subtitle">自定义新标签页</span>
+        </div>
+      </div>
+      <div class="controls">
+        <label class="file-btn">
+          <input id="importInput" type="file" accept="application/json" hidden>
+          导入设置
+        </label>
+        <button id="exportBtn" class="ghost">导出设置</button>
+        <label class="file-btn">
+          <input id="bgInput" type="file" accept="image/*" hidden>
+          更换背景
+        </label>
+        <button id="resetBg" class="ghost">重置背景</button>
+      </div>
+    </header>
+
+    <section class="search-card glass">
+      <form id="searchForm" class="search-form">
+        <select id="engineSelect" aria-label="搜索引擎">
+          <option value="bing">Bing</option>
+          <option value="google">Google</option>
+          <option value="baidu">百度</option>
+        </select>
+        <div class="search-input-wrap">
+          <input id="searchInput" type="text" placeholder="搜索或输入网址" autofocus>
+        </div>
+        <button type="submit" class="primary">搜索</button>
+      </form>
+    </section>
+
+    <section class="shortcuts glass">
+      <div class="section-head">
+        <h2>常用站点</h2>
+        <button id="addShortcut" class="ghost">+ 添加</button>
+      </div>
+      <div id="shortcutGrid" class="grid"></div>
+    </section>
+  </main>
+  <script src="newtab.js"></script>
+</body>
+</html>
+
